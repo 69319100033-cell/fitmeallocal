@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitMeal Local | อาหารเพื่อสุขภาพ คัดสรรวัตถุดิบ จัดมื้อให้ง่ายและสมดุล</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="FitMeal Local หน้าหลัก">
+        <img src="images/logo.png" alt="โลโก้ FitMeal Local" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">FitMeal Local</span>
+          <span class="brand-tagline">Healthy & Balanced Meals</span>
+        </div>
+      </a>
+
+      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="เปิดเมนูนำทาง" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
+        <ul class="nav-list">
+          <li>
+            <a href="#home" class="nav-link active">
+              <img src="images/icon-home.png" alt="" class="nav-icon" />
+              <span>หน้าแรก</span>
+            </a>
+          </li>
+          <li>
+            <a href="#features" class="nav-link">
+              <img src="images/icon-features.png" alt="" class="nav-icon" />
+              <span>จุดเด่นของเรา</span>
+            </a>
+          </li>
+          <li>
+            <a href="#products" class="nav-link">
+              <img src="images/icon-products.png" alt="" class="nav-icon" />
+              <span>เมนูสุขภาพ</span>
+            </a>
+          </li>
+          <li>
+            <a href="#promotion" class="nav-link">
+              <img src="images/icon-promotion.png" alt="" class="nav-icon" />
+              <span>โปรโมชั่น</span>
+            </a>
+          </li>
+          <li>
+            <a href="#footer" class="nav-link">
+              <img src="images/icon-contact.png" alt="" class="nav-icon" />
+              <span>ติดต่อเรา</span>
+            </a>
+          </li>
+        </ul>
+        <button type="button" class="btn btn-secondary nav-cta" id="openCartBtn">
+          ตะกร้าสั่งซื้อ (<span id="cartCount">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">สำหรับนักศึกษาและคนทำงาน อายุ 20–40 ปี</span>
+          <h1>จัดมื้อสุขภาพให้ <span class="highlight-green">ง่าย</span> และ <span class="highlight-orange">สมดุล</span> ในทุกวันเร่งรีบ</h1>
+          <p class="hero-desc">
+            <strong>FitMeal Local</strong> อาหารจานเดียวและสลัดที่คัดสรรวัตถุดิบคุณภาพ 
+            จัดสัดส่วนสารอาหารให้ครบถ้วน สะดวก อร่อย พร้อมทาน ตอบโจทย์คนใส่ใจสุขภาพ
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">ดูเมนูแนะนำ</a>
+            <a href="#promotion" class="btn btn-outline">ดูโปรโมชั่นพิเศษ</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>350–450</strong>
+              <span>kcal / มื้อ</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>คัดสรรสดใหม่</strong>
+              <span>วัตถุดิบท้องถิ่นคุณภาพ</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>สะดวกพร้อมทาน</strong>
+              <span>จัดส่งไวถึงออฟฟิศและหอพัก</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img src="images/banner.jpg" alt="อาหารจานเดียวและสลัดเพื่อสุขภาพ FitMeal Local" class="hero-img" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-badge">
+            <img src="images/icon-features.png" alt="" class="section-icon" />
+            <span>จุดเด่นของ FitMeal Local</span>
+          </div>
+          <h2>มื้อสุขภาพที่เข้าใจชีวิตวัยเรียนและวัยทำงาน</h2>
+          <p>เปลี่ยนเรื่องการดูแลสุขภาพที่ยุ่งยากให้กลายเป็นมื้ออร่อยที่สมดุลในทุกวัน</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-features.png" alt="คัดสรรวัตถุดิบ" />
+            </div>
+            <h3>คัดสรรวัตถุดิบคุณภาพ</h3>
+            <p>เลือกใช้ผักสดสะอาดและโปรตีนไขมันต่ำจากแหล่งผลิตท้องถิ่น ปรุงรสกลมกล่อม โซเดียมต่ำ ไม่ใส่ผงชูรส</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-products.png" alt="จัดมื้ออาหารให้ง่ายและสมดุล" />
+            </div>
+            <h3>จัดมื้ออาหารให้ง่ายและสมดุล</h3>
+            <p>ครบทั้งอาหารจานเดียวและสลัดที่คำนวณสัดส่วนคาร์บ โปรตีน ไขมันดี และไฟเบอร์ไว้อย่างลงตัวในกล่องเดียว</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrap">
+              <img src="images/icon-promotion.png" alt="สะดวกและคุ้มค่า" />
+            </div>
+            <h3>สะดวก รวดเร็ว คุ้มค่าทุกมื้อ</h3>
+            <p>ออกแบบบรรจุภัณฑ์ให้พกพาง่าย อุ่นทานสะดวก ประหยัดเวลาเตรียมอาหาร เหมาะกับช่วงพักเที่ยงและหลังเลิกงาน</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-badge">
+            <img src="images/icon-products.png" alt="" class="section-icon" />
+            <span>เมนูแนะนำ</span>
+          </div>
+          <h2>อาหารจานเดียว & สลัดคัดสรรวัตถุดิบ</h2>
+          <p>ปรุงสดใหม่ตามออเดอร์ จัดมื้ออาหารให้ง่ายและสมดุลในราคาเข้าถึงได้</p>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 01 -->
+          <article class="product-card" data-id="p01">
+            <div class="product-img-wrap">
+              <img src="images/product-01.jpg" alt="ชุดอาหารจานเดียวเพื่อสุขภาพ FitMeal Local" class="product-img" />
+              <span class="product-tag tag-green">อาหารจานเดียว • ขายดี</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>โปรตีนสูง</span>
+                <span>•</span>
+                <span>420 kcal</span>
+              </div>
+              <h3>ชุดข้าวไรซ์เบอร์รีอกไก่ย่างสมุนไพร</h3>
+              <p>อาหารจานเดียวสมดุลครบหมู่ ข้าวไรซ์เบอร์รีออร์แกนิกนุ่มหนึบ เสิร์ฟพร้อมอกไก่หมักสมุนไพรย่างหอมและผักย่างหลากสี</p>
+              <div class="product-footer">
+                <div class="price-box">
+                  <span class="price-currency">฿</span>
+                  <span class="price-amount">89</span>
+                  <span class="price-unit">/ กล่อง</span>
+                </div>
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="p01" data-name="ชุดข้าวไรซ์เบอร์รีอกไก่ย่างสมุนไพร" data-price="89">
+                  + เพิ่มลงตะกร้า
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 02 -->
+          <article class="product-card" data-id="p02">
+            <div class="product-img-wrap">
+              <img src="images/product-02.jpg" alt="สลัดเพื่อสุขภาพคัดสรรวัตถุดิบ FitMeal Local" class="product-img" />
+              <span class="product-tag tag-orange">สลัดเพื่อสุขภาพ • ไฟเบอร์สูง</span>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>วิตามินครบ</span>
+                <span>•</span>
+                <span>360 kcal</span>
+              </div>
+              <h3>สลัดโบวล์ธัญพืชและอะโวคาโด</h3>
+              <p>สลัดผักสดกรอบคัดพิเศษ ผสานอะโวคาโด ควินัว ถั่วแระญี่ปุ่น และไข่ต้มยางมะตูม คู่ซอสงาคั่วโฮมเมดสูตรไขมันต่ำ</p>
+              <div class="product-footer">
+                <div class="price-box">
+                  <span class="price-currency">฿</span>
+                  <span class="price-amount">95</span>
+                  <span class="price-unit">/ กล่อง</span>
+                </div>
+                <button type="button" class="btn btn-primary add-to-cart-btn" data-id="p02" data-name="สลัดโบวล์ธัญพืชและอะโวคาโด" data-price="95">
+                  + เพิ่มลงตะกร้า
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promotion Section -->
+    <section class="promotion-section" id="promotion">
+      <div class="container">
+        <div class="promo-card">
+          <div class="promo-media">
+            <img src="images/promotion.png" alt="โปรโมชั่น FitMeal Local" class="promo-img" />
+          </div>
+          <div class="promo-content">
+            <div class="section-title-badge promo-badge">
+              <img src="images/icon-promotion.png" alt="" class="section-icon" />
+              <span>โปรโมชั่นสำหรับนักศึกษาและคนทำงาน</span>
+            </div>
+            <h2>เซ็ตมื้อสุขภาพสุดคุ้ม 5 วันทำงาน</h2>
+            <p class="promo-desc">
+              จัดมื้อกลางวันให้สมดุลตลอดสัปดาห์ สั่งชุดอาหารจานเดียวและสลัดรวม 5 กล่อง 
+              <strong>รับส่วนลดทันที 15%</strong> เหลือเพียง <strong>฿390</strong> (จากปกติ ฿460) 
+              หรือใช้โค้ดส่วนลดสำหรับสั่งซื้อออนไลน์ได้ทันที
+            </p>
+            <div class="promo-code-box">
+              <span>โค้ดส่วนลด:</span>
+              <strong id="promoCodeText">FITLOCAL15</strong>
+              <button type="button" class="btn btn-secondary btn-sm" id="copyPromoBtn">คัดลอกโค้ด</button>
+            </div>
+            <div class="promo-actions">
+              <button type="button" class="btn btn-primary" id="claimPromoSetBtn">
+                สั่งเซ็ตโปรโมชั่น 5 กล่อง (฿390)
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-logo-link">
+          <img src="images/logo.png" alt="FitMeal Local" class="brand-logo" />
+          <div class="brand-text">
+            <span class="brand-name">FitMeal Local</span>
+            <span class="brand-tagline">ธุรกิจอาหารเพื่อสุขภาพ</span>
+          </div>
+        </a>
+        <p>อาหารจานเดียวและสลัดที่คัดสรรวัตถุดิบ จัดมื้ออาหารให้ง่ายและสมดุล เพื่อนักศึกษาและคนทำงานอายุ 20–40 ปี</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>เมนูลัด</h4>
+        <ul>
+          <li><a href="#home">หน้าแรก</a></li>
+          <li><a href="#features">จุดเด่นของเรา</a></li>
+          <li><a href="#products">เมนูสุขภาพ</a></li>
+          <li><a href="#promotion">โปรโมชั่น</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>
+          <img src="images/icon-contact.png" alt="" class="footer-icon" />
+          ติดต่อเรา
+        </h4>
+        <p>เปิดบริการ: จันทร์ – เสาร์ เวลา 07:30 – 19:30 น.</p>
+        <p>โทร: <a href="tel:0891234567">089-123-4567</a></p>
+        <p>LINE: <strong>@FitMealLocal</strong></p>
+        <p>จัดส่งครอบคลุมโซนมหาวิทยาลัยและอาคารสำนักงานใกล้เคียง</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 FitMeal Local. สงวนลิขสิทธิ์ทั้งหมด.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div class="modal-backdrop" id="cartModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+      <div class="modal-header">
+        <h3 id="cartModalTitle">ตะกร้าสั่งซื้อ FitMeal Local</h3>
+        <button type="button" class="modal-close" id="closeCartBtn" aria-label="ปิดหน้าต่าง">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div id="cartItemsList" class="cart-items-list">
+          <p class="empty-cart-msg">ยังไม่มีรายการอาหารในตะกร้า</p>
+        </div>
+        <div class="cart-promo-row">
+          <input type="text" id="cartPromoInput" placeholder="กรอกโค้ดส่วนลด เช่น FITLOCAL15" aria-label="โค้ดส่วนลด" />
+          <button type="button" class="btn btn-secondary btn-sm" id="applyPromoBtn">ใช้โค้ด</button>
+        </div>
+        <p id="promoFeedback" class="promo-feedback"></p>
+        <div class="cart-summary">
+          <div class="summary-row">
+            <span>ยอดรวมสินค้า</span>
+            <span id="subtotalPrice">฿0</span>
+          </div>
+          <div class="summary-row discount-row">
+            <span>ส่วนลด</span>
+            <span id="discountPrice">-฿0</span>
+          </div>
+          <div class="summary-row total-row">
+            <span>ยอดชำระสุทธิ</span>
+            <span id="totalPrice">฿0</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline" id="clearCartBtn">ล้างตะกร้า</button>
+        <button type="button" class="btn btn-primary" id="checkoutBtn">ยืนยันคำสั่งซื้อ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
